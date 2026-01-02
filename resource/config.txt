@@ -1,0 +1,8 @@
+segment=20 
+epsilon=0
+little_count=40
+rand_range=360.0
+max_count=500
+eps=0.9
+pc_use=0
+show=0
