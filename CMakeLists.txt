@@ -228,7 +228,6 @@ add_executable(cfphik_test
 src/cfphik_test.cpp)
 add_dependencies(cfphik_test ${${PROJECT_NAME}_EXPORTED_TARGETS} ${catkin_EXPORTED_TARGETS})
 target_link_libraries(cfphik_test
-cfphik_single6dof
-# -lcfphik_single6dof
+-lcfphik_single6dof
 ${catkin_LIBRARIES}
 )
